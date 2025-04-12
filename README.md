@@ -72,6 +72,8 @@ curl -X POST http://localhost:8000/evaluate \
     "encryption_passed": true,
     "reroute_signal": false
 }'
+---
+
 ![Screenshot 2025-04-12 214928](https://github.com/user-attachments/assets/a894d3e7-7f1b-4e55-bee2-7f59102845a2)
 ![Screenshot 2025-04-12 215058](https://github.com/user-attachments/assets/d72f6a48-38c4-457b-b184-20996ebd0b1f)
 ![Screenshot 2025-04-12 214938](https://github.com/user-attachments/assets/f0c3fa62-70ef-4adc-9aca-3deaf2c48e51)
