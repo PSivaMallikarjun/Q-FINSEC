@@ -72,3 +72,13 @@ curl -X POST http://localhost:8000/evaluate \
     "encryption_passed": true,
     "reroute_signal": false
 }'
+![Screenshot 2025-04-12 214928](https://github.com/user-attachments/assets/a894d3e7-7f1b-4e55-bee2-7f59102845a2)
+![Screenshot 2025-04-12 215058](https://github.com/user-attachments/assets/d72f6a48-38c4-457b-b184-20996ebd0b1f)
+![Screenshot 2025-04-12 214938](https://github.com/user-attachments/assets/f0c3fa62-70ef-4adc-9aca-3deaf2c48e51)
+![Screenshot 2025-04-12 215155](https://github.com/user-attachments/assets/6bb3531e-7211-4820-930a-dcd79a0ce286)
+![Screenshot 2025-04-12 215144](https://github.com/user-attachments/assets/a1f857b7-1242-4b71-b827-637e1fc422af)
+![Screenshot 2025-04-12 215118](https://github.com/user-attachments/assets/9ea3b6d1-98ed-43e9-96e8-ce68f4ab03d8)
+![Screenshot 2025-04-12 215352](https://github.com/user-attachments/assets/8c9b8e43-365c-4b1e-b180-632ec57f379f)
+![Screenshot 2025-04-12 215341](https://github.com/user-attachments/assets/f7d13b5b-e56a-4d90-9624-4b03700408ed)
+![Screenshot 2025-04-12 215327](https://github.com/user-attachments/assets/ad06d20c-434a-418f-89ba-c2856c812a88)
+![Screenshot 2025-04-12 215217](https://github.com/user-attachments/assets/115b0c18-063c-42bf-bd36-6382352de29a)
